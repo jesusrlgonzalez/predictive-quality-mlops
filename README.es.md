@@ -4,6 +4,8 @@
 
 **[Demo en vivo](https://huggingface.co/spaces/JesusRLGonzalez/predictive-quality-mlops)** | **[Página del proyecto](https://jesusrlgonzalez.github.io/predictive-quality-mlops/)**
 
+> **¿Tienes este problema?** Este repositorio es una muestra abierta del método. Mira [el problema y lo que propongo](https://jesusrlgonzalez.github.io/landing/soluciones/vale-la-pena-un-modelo-de-calidad/) o mis [productos y servicios](https://jesusrlgonzalez.github.io/landing/productos/).
+
 **Sistema de soporte a decisiones de calidad industrial, de punta a punta:** predice qué lotes de semiconductores (SECOM) tienen riesgo de falla, traduce el resultado a pesos ahorrados o gastados, lo expone como API y dashboard, y vigila su propia degradación. El mantenimiento predictivo con NASA C-MAPSS está en su propio repositorio: [predictive-maintenance-survival-cmapss](https://github.com/jesusrlgonzalez/predictive-maintenance-survival-cmapss).
 
 ## Resumen ejecutivo
